@@ -27,6 +27,7 @@ Current list of NATS Organization Maintainers. You can view our Governance and M
 | Charlie Strawn | cdstrawn@gmail.com | [@charliestrawn](https://github.com/charliestrawn) | Workiva |
 | Colin Sullivan | colin@luxantsolutions.com | [@ColinSullivan1](https://github.com/ColinSullivan1) | Luxant Solutions |
 | Neil Twigg | neil@nats.io | [@neilalexander](https://github.com/neilalexander) | Synadia |
+| Maurice van Veen | maurice@nats.io | [@MauriceVanVeen](https://github.com/MauriceVanVeen) | Synadia |
 | Christopher Watford | christopher.watford@gmail.com | [@sixlettervariables](https://github.com/sixlettervariables) | Essential Personnel |
 
 ### Project/Sub-project Inventory
