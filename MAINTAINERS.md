@@ -22,6 +22,7 @@ Current list of NATS Organization Maintainers. You can view our Governance and M
 | Alberto Ricart | alberto@nats.io | [@aricart](https://github.com/aricart) | Synadia |
 | Michael Ries | riesmmm@gmail.com | [@mmmries](https://github.com/mmmries) | Salesforce |
 | Byron Ruth | byron@nats.io | [@bruth](https://github.com/bruth) | Synadia |
+| Daniele Sciascia | daniele@nats.io | [@sciascid](https://github.com/sciascid) | Synadia |
 | Brian Shannan | brianshannan@gmail.com | [@brianshannan](https://github.com/brianshannan) | Workiva |
 | Oleg Shaldybin | olegsh@google.com | [@olegshaldybin](https://github.com/olegshaldybin) | Independent |
 | Charlie Strawn | cdstrawn@gmail.com | [@charliestrawn](https://github.com/charliestrawn) | Workiva |
